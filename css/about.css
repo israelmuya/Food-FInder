@@ -1,0 +1,117 @@
+/*
+  Student Names: Henry Sanderson, Andres Eguez, Israel Muya
+  File Name: about.css
+  Current Date: 20 April 2025
+*/
+
+/* This is for styles for the about page. */
+
+/* About Intro Section */
+.about-intro {
+  text-align: center;
+  /* padding: 40px 20px; */
+  background-color: #f4f4f4;
+  margin-bottom: 30px;
+  padding: 20px 0;
+}
+
+.about-intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.about-intro p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.about-intro img,
+.about-details .about-section img {
+  width: 100%;
+  max-width: 400px;   
+  height: 250px;      
+  object-fit: cover; 
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 20px auto 0;
+
+  /* Animation properties for initial appearance */
+  opacity: 1;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.about-intro img.animate,
+.about-details .about-section img.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-intro img:hover,
+.about-details .about-section img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+/* About details section */
+.about-details h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #ff6f61;
+  border-bottom: 2px solid #ff6f61;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.about-details p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin-bottom: 10px;
+}
+/* Style for the credits of the video */
+.video-credit {
+  background-color: #f9f9f9; 
+  padding: 20px; 
+  margin-top: 20px; 
+  border-radius: 8px; 
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); 
+  font-size: 1rem; 
+  color: #333; 
+  line-height: 1.6; 
+  max-width: 800px; 
+  margin-left: auto; 
+  margin-right: auto; 
+}
+
+/* Styling for the strong text which is the name of the author of the video */
+.video-credit strong {
+  color: #1e3a5f; 
+  font-size: 1.1rem; 
+}
+
+/* Styling for links (contact information) */
+.video-credit a {
+  color: #1e3a5f; 
+  text-decoration: none; 
+  font-weight: bold; 
+  transition: color 0.3s ease; 
+}
+
+.video-credit a:hover {
+  color: #ff6f61; 
+  text-decoration: underline; 
+}
+
+/* Media Querry for desktops */
+@media (min-width: 1024px) {
+  /* Adjust the About page intro section for larger displays */
+  .about-intro h1 {
+    font-size: 3rem;
+  }
+  .about-intro p {
+    font-size: 1.3rem;
+  }
+}

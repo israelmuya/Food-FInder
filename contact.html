@@ -1,0 +1,194 @@
+<!--
+	Student Names: Henry Sanderson, Andres Eguez, Israel Muya
+	File Name: contact.html
+	Current Date: 17 April 2025
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Head section -->
+
+<head>
+  <title>Contact - Food Finder</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg" href="./images/logo.svg">
+  <!-- Links to stylesheets -->
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/contact.css">
+  <!-- Link to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+  <!-- Link to Bootstrap stylesheet -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+
+<!-- Body section -->
+
+<body>
+  <!-- Header with Navigation -->
+  <header>
+    <div class=" header-container">
+      <!-- Left: Logo -->
+      <div class="header-left">
+        <a href="index.html"><img src="./images/logo.svg" alt="Food Finder Logo" class="logo"></a>
+      </div>
+
+      <div class="header-center">
+        <h1>Food Finder</h1>
+      </div>
+
+      <div class="header-right">
+        <nav>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html" class="current">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Hamburger Menu -->
+        <div class="hamburger-menu" id="hamburger-menu">
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobile-nav">
+          <ul class="nav-list">
+            <li><a href="./index.html" class="current">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <h1>Contact Us</h1>
+    <!-- Styling this table with Bootstrap -->
+    <table class="table">
+      <tr>
+        <td>E-mail</td>
+        <td><a href="mailto:foodfinder@example.com">foodfinder@example.com</a></td>
+      </tr>
+      <tr>
+        <td>Telephone</td>
+        <td><a href="tel:4355556700">(435) 555-8760</a></td>
+      </tr>
+      <tr>
+        <td>Office Hours</td>
+        <td>Mon-Fri 8AM-5PM</td>
+      </tr>
+    </table>
+
+    <h2>Map</h2>
+    <iframe class="map"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3157.8142610020855!2d-113.06887102493192!3d37.677071972010125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80b561bb8ea5078d%3A0x678de5c5327f9cb3!2sSouthern%20Utah%20Museum%20of%20Art!5e0!3m2!1sen!2sus!4v1744729419627!5m2!1sen!2sus"
+      width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <!-- Using Bootstrap to style this form -->
+    <div class="table-section">
+      <h2>Contact Form</h2>
+      <form action="#" method="post" class="contact-form">
+        <div class="form-group">
+          <label for="name">Name:</label><br>
+          <input type="text" class="form-control" id="name" name="name" required><br><br>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Create a Password:</label><br>
+          <input type="password" class="form-control" id="password" name="password" required><br><br>
+        </div>
+
+        <div class="form-group">
+          <label>Preferred Contact Method:</label><br>
+          <input type="radio" class="form-control" id="email" name="contact_method" value="email" checked>
+          <label for="email">Email</label><br>
+          <input type="radio" class="form-control" id="phone" name="contact_method" value="phone">
+          <label for="phone">Phone</label><br><br>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Message:</label><br>
+          <textarea id="message" class="form-control" name="message" rows="5" cols="30" required></textarea><br><br>
+        </div>
+
+        <div class="form-group">
+          <input type="checkbox" class="form-control" id="terms" name="terms" required>
+          <label for="terms">I agree to the terms and conditions</label><br><br>
+        </div>
+
+        <div class="form-group">
+          <input type="submit" class="form-control" value="Submit">
+        </div>
+      </form>
+    </div>
+
+    <!-- Profiles of contributors - put your contact card here -->
+    <div id="contact-card">
+      <h1>Andres Eguez</h1>
+      <p>Worked on by: Andres Eguez</p>
+      <a href="portfolio_index_andres_eguez.html" target="_blank">Portfolio</a>
+    </div>
+
+    <div id="contact-card">
+      <img src="./images/henry.jpg">
+      <h1>Henry Sanderson</h1>
+      <p>Henry is an undergraduate interested in visual design, programming, and music.</p>
+      <p>Portfolio: <a href="https://heinzsander.net/" target="blank">heinzsander.net</a></p>
+    </div>
+
+    <div id="contact-card">
+      <img src="images/‏israel_muya.jpeg">
+      <h1>Israel Muya</h1>
+      <p>Worked on by: Israel</p>
+      <a href="./portfolio_contact_israel_muya.html">Portfolio</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Food Finder. All rights reserved.</p>
+      <p>Worked on by: Andres Eguez, Israel Muya (<a href="portfolio_contact_israel_muya.html" target="_blank">Portfolio</a>), Henry Sanderson (<a href="https://heinzsander.net/"
+          target="blank">heinzsander.net</a>)</p>
+    </div>
+    
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com" target="_blank" class="social-icon">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+
+      <a href="https://www.instagram.com" target="_blank" class="social-icon">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://www.x.com" target="_blank" class="social-icon">
+        <i class="fas fa-times"></i>
+      </a>
+    </div>
+
+  </footer>
+
+  <!-- Links to various scripts -->
+  <script src="./scripts/animations.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+    integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+    integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

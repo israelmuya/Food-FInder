@@ -1,0 +1,140 @@
+<!--
+	Student Names: Henry Sanderson, Andres Eguez, Israel Muya
+	File Name: index.html
+	Current Date: 17 April 2025
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Head section -->
+
+<head>
+  <title>Food Finder - Cedar City Restaurants</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg" href="./images/logo.svg">
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="./css/styles.css">
+  <!-- Link to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+
+<body>
+  <!-- Header with Navigation -->
+  <header>
+    <div class="header-container">
+
+      <!-- Logo -->
+      <div class="header-left">
+        <a href="index.html"><img src="./images/logo.svg" alt="Food Finder Logo" class="logo"></a>
+      </div>
+
+      <div class="header-center">
+        <h1>Food Finder</h1>
+      </div>
+
+      <div class="header-right">
+        <nav>
+          <ul>
+            <li><a href="./index.html" class="current">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Hamburger Menu -->
+        <div class="hamburger-menu" id="hamburger-menu">
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobile-nav">
+          <ul class="nav-list">
+            <li><a href="./index.html" class="current">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Background Image and Search Form -->
+    <section class="hero tablet-desktop">
+      <div class="container">
+        <h2>Discover the Best Restaurants in Cedar City</h2>
+        <p>Explore a curated list of local dining spots that offer diverse culinary experiences.</p>
+        <form class="search-form">
+          <input type="text" name="search" placeholder="Search restaurants...">
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Mobile-only section -->
+    <section class="site-intro mobile-only">
+      <img src="./images/cedar-city.jpg">
+      <div class="container">
+        <h2>Discover the Best Restaurants in Cedar City</h2>
+        <p>Stymied trying to find the best places to eat in Cedar City? Wonder no longer! Explore this curated list of
+          local dining spots for every culinary taste.</p>
+      </div>
+    </section>
+
+    <!-- Featured Restaurants Section -->
+    <section class="restaurants">
+      <div class="container">
+        <div class="restaurant-header">
+          <h2>Featured Restaurants</h2>
+          <p>Click on each card to view the description.</p>
+        </div>
+        <div class="restaurant-grid">
+          <!-- Restaurant Cards Go Here (added by content.js) -->
+        </div>
+      </div>
+      <p style="margin-top: 30px; font-size: 1.3em; font-family: serif; font-style: italic;">We hope you enjoy your
+        visit to Cedar City!</p>
+    </section>
+  </main>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Food Finder. All rights reserved.</p>
+      <p>Worked on by: Andres Eguez (<a href="portfolio_index_andres_eguez.html" target="_blank">Portfolio</a>), Henry Sanderson (<a
+          href="https://heinzsander.net/" target="blank">heinzsander.net</a>)Israel Muya (<a href="portfolio_contact_israel_muya.html" target="_blank">Potfolio</a>)</p>
+    </div>
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com" target="_blank" class="social-icon">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+
+      <a href="https://www.instagram.com" target="_blank" class="social-icon">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://www.x.com" target="_blank" class="social-icon">
+        <i class="fas fa-times"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Link to JQuery and content script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="scripts/content.js"></script>
+  <script src="scripts/animations.js"></script>
+
+</html>
