@@ -4,7 +4,7 @@ A responsive, multi-page website that helps people discover restaurants in Cedar
 
 Built as a team course project at Southern Utah University (Spring 2025).
 
-**Live site:** _add your GitHub Pages link here_
+**Live site:** https://israelmuya.github.io/Food-FInder/
 
 ## Features
 - **Restaurant directory:** 20 local and chain restaurants shown as cards with photo, cuisine, rating and address
